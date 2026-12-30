@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зашторь што.ru — Дизайн, пошив и повес штор</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 1. ШАПКА САЙТА -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="img/logo.png" alt="Логотип Зашторь што.ru">
+                <div class="logo-text">
+                    <span class="logo-title">Зашторь што.ru</span>
+                    <span class="logo-subtitle">Текстильное оформление - Вашего интерьера</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="#about">О нас</a>
+                <a href="#media">Атмосфера</a>
+                <a href="#portfolio">Портфолио</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h1>Текстильный стиль с характером</h1>
+                <p>Создаем уникальный дизайн штор, бережно отшиваем на заказ и профессионально развешиваем у вас дома. От идеи до идеальной складки.</p>
+                <a href="#contacts" class="btn">Обсудить проект</a>
+            </div>
+            <div class="hero-image">
+                <img src="img/hero-art.png" alt="Фирменный арт Зашторь што.ru">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. О НАС И УСЛУГИ -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Чем мы занимаемся</h2>
+            <p class="section-subtitle">Берем на себя весь цикл оформления окна — вам остается только наслаждаться уютом.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>01. Дизайн и подбор</h3>
+                    <p>Выезжаем на замер, подбираем ткани, карнизы и фурнитуру под ваш интерьер, освещение и бюджет.</p>
+                </div>
+                <div class="service-card">
+                    <h3>02. Пошив штор</h3>
+                    <p>Аккуратный индивидуальный пошив любой сложности: классические портьеры, тюль, римские шторы, ламбрекены.</p>
+                </div>
+                <div class="service-card">
+                    <h3>03. Монтаж и повес</h3>
+                    <p>Устанавливаем карнизы, отпариваем готовые изделия и красиво драпируем каждую складку на объекте.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ФИРМЕННЫЙ ВАЙБ (ВИДЕО И ПЕСНЯ) -->
+    <section id="media" class="brand-media">
+        <div class="container">
+            <h2>Больше, чем просто шторы</h2>
+            <p class="section-subtitle">У нашего бренда свой ритм и настроение. Включай наш трек и смотри видео, пока выбираешь идеи для интерьера.</p>
+            
+            <div class="media-grid">
+                <div class="video-box">
+                    <video controls poster="img/Prewiu-video2.png">
+                        <source src="media/video-girl.mp4" type="video/mp4">
+                        Ваш браузер не поддерживает видео.
+                    </video>
+                </div>
+                <div class="audio-box">
+                    <h3>Фирменный трек «Зашторь што.ru»</h3>
+                    <p>Наше настроение в звуке</p>
+                    <audio controls>
+                        <source src="media/audio-zashtor.mp3" type="audio/mpeg">
+                        Ваш браузер не поддерживает аудио.
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ПОРТФОЛИО (Карточки подгружаются автоматически из js/script.js) -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Наши работы</h2>
+            <p class="section-subtitle">Нажмите на любой проект, чтобы посмотреть все фотографии и подробное описание.</p>
+            
+            <div id="portfolio-grid" class="portfolio-grid"></div>
+        </div>
+    </section>
+
+    <!-- 6. КОНТАКТЫ -->
+    <footer id="contacts" class="footer">
+        <div class="container footer-container">
+            <div class="contacts-info">
+                <h2>Свяжитесь с нами</h2>
+                <p>Пишите или звоните — проконсультируем и запишем на замер.</p>
+                
+                <ul class="contact-list">
+                    <li><strong>Телефон:</strong> <a href="tel:+79604572219">8 960 457 22 19</a></li>
+                    <li><strong>Почта:</strong> <a href="mailto:Zashtor_shto.ru@mail.ru">Zashtor_shto.ru@mail.ru</a></li>
+                </ul>
+
+                <div class="social-buttons">
+                    <a href="https://wa.me/79604572219" target="_blank" class="social-btn whatsapp">WhatsApp</a>
+                    <a href="https://t.me/+79604572219" target="_blank" class="social-btn telegram">Telegram</a>
+                    <a href="https://www.instagram.com/zashtor_shto.ru/" target="_blank" class="social-btn instagram">Instagram</a>
+                </div>
+            </div>
+
+            <div class="qr-box">
+                <img src="img/qr-code3.png" alt="QR-код визитка Зашторь што.ru">
+                <span>Сохранить визитку</span>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Зашторь што.ru — Дизайн, пошив и повес штор
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНОЕ ОКНО ПРОЕКТА (Слайдер со стрелками + миниатюры + описание) -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <button id="modal-close" class="modal-close">&times;</button>
+            <h3 id="modal-title">Название проекта</h3>
+            
+            <!-- Главное большое фото со стрелками -->
+            <div class="slider-main">
+                <button id="prev-photo" class="slider-btn prev" aria-label="Предыдущее фото">&#10094;</button>
+                <img id="modal-main-img" src="" alt="Фото проекта">
+                <button id="next-photo" class="slider-btn next" aria-label="Следующее фото">&#10095;</button>
+            </div>
+
+            <!-- Полоса миниатюр под большим фото -->
+            <div id="modal-thumbs" class="modal-thumbs"></div>
+            
+            <!-- Описание проекта под фотографиями -->
+            <div class="modal-description">
+                <h4>О проекте:</h4>
+                <p id="modal-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
